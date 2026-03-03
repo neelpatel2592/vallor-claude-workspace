@@ -1,0 +1,49 @@
+{
+  "name": "linkedin-content",
+  "version": "1.0.0",
+  "description": "LinkedIn content creation plugin for Vallor with AI-powered copywriting",
+  "author": "Vallor",
+  "schema": {
+    "commands": [
+      {
+        "name": "linkedin-post",
+        "description": "Generate LinkedIn posts with Vallor brand voice",
+        "path": "commands/linkedin-post.md"
+      }
+    ],
+    "skills": [
+      {
+        "name": "brand-voice",
+        "description": "Vallor tone, messaging guidelines, dos and donts",
+        "path": "skills/brand-voice/SKILL.md"
+      },
+      {
+        "name": "linkedin-writer",
+        "description": "LinkedIn post formats, hooks, and CTAs",
+        "path": "skills/linkedin-writer/SKILL.md"
+      },
+      {
+        "name": "design-guide",
+        "description": "Brand colors, image specifications, and visual guidelines",
+        "path": "skills/design-guide/SKILL.md"
+      }
+    ],
+    "resources": [
+      {
+        "name": "past-posts",
+        "description": "Top performing LinkedIn posts",
+        "path": "resources/past-posts.md"
+      },
+      {
+        "name": "messaging",
+        "description": "Key product messaging and talking points",
+        "path": "resources/messaging.md"
+      },
+      {
+        "name": "icp",
+        "description": "Ideal customer profiles",
+        "path": "resources/icp.md"
+      }
+    ]
+  }
+}
